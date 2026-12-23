@@ -19,6 +19,11 @@
 * **code:** report cancelled MCP OAuth logins ([#8835](https://github.com/langchain-ai/deepagents/issues/8835)) ([10bd387](https://github.com/langchain-ai/deepagents/commit/10bd387ec70858c09e3c12cf4e03484b1bc26cf1))
 * **code:** show the in-app MCP sign-in command ([#8834](https://github.com/langchain-ai/deepagents/issues/8834)) ([7569b08](https://github.com/langchain-ai/deepagents/commit/7569b0829029207338171d2c74372879b521ca64))
 
+### Dependencies
+
+- `deepagents`: `==0.7.54` → `==0.7.55`
+- `langsmith`: `>=0.18.0` → `>=0.18.2`
+
 ## [0.2.29](https://github.com/langchain-ai/deepagents/compare/deepagents-code==0.2.28...deepagents-code==0.2.29) (2026-12-22)
 
 ### Features
